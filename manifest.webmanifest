@@ -1,0 +1,15 @@
+{
+ "name": "Ōte: phonk shogi",
+ "short_name": "Ōte",
+ "start_url": "./",
+ "display": "fullscreen",
+ "background_color": "#140d12",
+ "theme_color": "#140d12",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
